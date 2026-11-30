@@ -40,6 +40,8 @@ slug: baptism
 
   - The Bible repeatedly explains baptism as happening after believing (not at the moment of believing) and so the two moments are separate (which is why they are usually listed separately, as in Acts 18:8).
 
+  - Paul's "one baptism" (Ephesians 4:5) is part of a list about the unity of the body — "one body," "one Spirit," "one Lord," "one faith" — not a claim that Scripture uses the word in only one sense. Hebrews 6:2 even speaks of "baptisms" in the plural. And if one baptism is the essential one, Paul identifies it as the Spirit's work: "by one Spirit we were all baptized into one body" (1 Corinthians 12:13).
+
 ### Faith Alone
 
 The Bible teaches that salvation comes through faith alone, apart from any "works" (including the "work" of being baptized with water).
@@ -60,6 +62,8 @@ The Bible teaches that salvation comes through faith alone, apart from any "work
 
 - Romans 1:16 — The Gospel is "the power of God for salvation to everyone who believes." The phrase "*everyone* who believes" includes those who believe without being baptized.
 
+- Galatians 3:26–27 — Paul's order is faith first: "you are all sons of God through faith" (verse 26) comes before "baptized into Christ" (verse 27).
+
 
 ### Baptism is still important.
 
@@ -79,7 +83,7 @@ Scripture repeatedly provides examples of salvation happening *without* baptism,
 
 - **The sinful woman** (Luke 7:36–50). Jesus didn't tell this woman, "Come, be baptized." Instead, He said: "Your faith has saved you; go in peace." He sent her off with assurance of salvation and without baptizing her.
 
-- **The thief on the cross** (Luke 23:39–43). Jesus tells the dying criminal, "Today you will be with me in paradise." Baptism did not occur in this situation.
+- **The thief on the cross** (Luke 23:39–43). Jesus tells the dying criminal, "Today you will be with me in paradise." Baptism did not occur in this situation. If the objection is that the thief died before baptism was commanded, the same assurance appears elsewhere: Jesus told the sinful woman, "Your faith has saved you" (Luke 7:50), and after the resurrection the pattern holds — Cornelius received the Holy Spirit before he was baptized.
 
 - **Cornelius and his household** (Acts 10:44–48). After Peter preached the Gospel, the people of this household (1) received the Holy Spirit, (2) exalted God, and (3) spoke in tongues. Scripture says[^1] that each of the three results is an indicator that salvation has occurred. And as a consequence, the new Christians were *then* baptized.
 
