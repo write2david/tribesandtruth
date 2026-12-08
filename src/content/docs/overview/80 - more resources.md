@@ -63,7 +63,7 @@ slug: more
 ## News & Articles
 
 - **Hamburg, New York:** [CPS seized 14 children from the community](https://bitterwinter.org/the-2026-raid-on-the-children-of-the-twelve-tribes-in-hamburg-ny-1-an-anti-cult-campaign/) in February 2026, after a member pleaded guilty to a sex crime against a 14-year-old girl (Bitter Winter series, written from the members' perspective): [the parents' account](https://bitterwinter.org/the-2026-raid-on-the-children-of-the-twelve-tribes-in-hamburg-ny-2-the-parents-speak-out/) and [the trial](https://bitterwinter.org/the-2026-raid-on-the-children-of-the-twelve-tribes-in-hamburg-ny-3-the-trial/).
-  - The Erie County DA's release on the [sentencing of Naphtali Masse](https://www4.erie.gov/da/press/hamburg-man-sentenced-attempted-rape) for attempted rape (October 2026).
+  - The Erie County DA's release on the [sentencing of Naphtali Masse](https://www4.erie.gov/da/press/hamburg-man-sentenced-attempted-rape) for attempted rape (October 2026); news coverage from [WIVB News 4](https://www.wivb.com/news/crime/hamburg-man-sentenced-for-trying-to-rape-15-year-old/) and [WNY News Now](https://wnynewsnow.com/2026/10/16/hamburg-man-sentenced-to-prison-for-attempted-rape-of-minor/).
 
 - **Tennessee:** [Homicide in the community](https://mainstreetmediatn.com/articles/local/updated-homicide-charges-filed-after-body-found/)
 
